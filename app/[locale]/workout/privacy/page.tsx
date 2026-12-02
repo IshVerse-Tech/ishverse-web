@@ -1,7 +1,7 @@
 /**
  * Module: WorkoutPrivacy
  * Context: See docs/design/DESIGN-SYSTEM.md (Product pages) — Workout product pages.
- * English policy for the native iOS and Apple Watch app; web app is explicitly outside this scope.
+ * English policy for the native iOS app; web app is explicitly outside this scope.
  * Exports: WorkoutPrivacy
  */
 import type { Metadata } from "next";
@@ -9,7 +9,7 @@ import { withSocial } from "@/lib/seo";
 export const metadata: Metadata = withSocial("workout", {
   title: "ISH Workout — Privacy policy",
   description:
-    "How the ISH Workout iOS and Apple Watch app handles local records, permissions, subscriptions and support requests.",
+    "How the ISH Workout iOS app handles local records, permissions, subscriptions and support requests.",
   alternates: {
     canonical: "https://workout.ishverse.com/privacy",
     languages: {
@@ -21,7 +21,7 @@ export const metadata: Metadata = withSocial("workout", {
 const sections = [
   [
     "Scope",
-    "This policy describes the ISH Workout native iOS and Apple Watch app provided under the IshVerse brand, including its widgets. This marketing website is hosted on Vercel, which processes requests and technical connection information to deliver the site.",
+    "This policy describes the ISH Workout native iOS app provided under the IshVerse brand, including its widgets. This marketing website is hosted on Vercel, which processes requests and technical connection information to deliver the site.",
   ],
   [
     "Records on your device",
@@ -29,15 +29,11 @@ const sections = [
   ],
   [
     "Location, motion and weather",
-    "With your permission, the app uses location to measure runs, record their routes and show your position on a map. Motion information supports activity tracking. Maps are supplied by Apple services. When a run ends, the app may send that run’s end location to Apple’s WeatherKit service to save the weather conditions with the run. You can manage permissions in iPhone Settings; disabling them may limit the corresponding features.",
+    "With your permission, the app uses location to measure runs, record their routes and show your position on a map, including in the background while a run is active. Motion information supports activity tracking. Maps are supplied by Apple services. When a run ends, the app may send that run’s end location to Apple’s WeatherKit service to save the weather conditions with the run. You can manage permissions in iPhone Settings; disabling them may limit the corresponding features.",
   ],
   [
     "Apple Health",
-    "Apple Health integration is optional. With your authorization, the app can save body weight, water consumption and workouts to Apple Health, and read body weight, water, steps, walking and running distance, flights climbed and active energy to show your activity. The Apple Watch app can also read heart rate, distance and active energy during a workout. Health information is not used for advertising or sold. You can manage the app’s access in the Health app. Revoking access does not remove records already saved to Health.",
-  ],
-  [
-    "Apple Watch",
-    "If you use the Apple Watch app, your iPhone and Apple Watch exchange workout, habit and summary information directly using Apple’s device connection. This information is not sent to an IshVerse server.",
+    "Apple Health integration is optional. With your authorization, the app can save body weight, water consumption and workouts to Apple Health, and read body weight, water, steps, walking and running distance, flights climbed and active energy to show your activity. Health information is not used for advertising or sold. You can manage the app’s access in the Health app. Revoking access does not remove records already saved to Health.",
   ],
   [
     "Reminders and notifications",
@@ -49,7 +45,7 @@ const sections = [
   ],
   [
     "Subscriptions",
-    "Optional ISH Pro subscriptions are processed by Apple through the App Store. The app uses StoreKit purchase and subscription information to determine access to Pro features. We do not receive your card details. Subscription access belongs to your Apple Account and is separate from your local profile and fitness records. Manage or cancel subscriptions in Apple’s subscription settings.",
+    "Optional ISH Pro subscriptions are processed by Apple through the App Store. The app uses StoreKit purchase and subscription information to determine access to Pro features. We do not receive your payment details. Subscription access belongs to your Apple Account and is separate from your local profile and fitness records. Manage or cancel subscriptions in Apple’s subscription settings.",
   ],
   [
     "Exports and deletion",
@@ -70,7 +66,7 @@ export default function WorkoutPrivacy() {
       <p className="text-sm text-accent-text">ISH Workout · iOS</p>
       <h1 className="mt-4 text-4xl font-bold">Privacy policy</h1>
       <p className="mt-4 text-sm text-fg-secondary">
-        Last updated: November 15, 2026 · This policy is provided in English.
+        Last updated: December 2, 2026 · This policy is provided in English.
       </p>
       <div className="mt-12 space-y-10">
         {sections.map(([title, body]) => (
