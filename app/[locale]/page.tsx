@@ -3,7 +3,7 @@
  * Context: See DESIGN.md §10 — page blueprint. Localized (Phase 4).
  *
  * Composes the full company landing page: Hero (VerseGlobe) · Ecosystem ·
- * Philosophy (dark story band) · Principles · Contact, between the shared
+ * Philosophy (dark story band) · Story (timeline) · Principles · Contact, between the shared
  * header and footer, plus Organization structured data (logo for search).
  *
  * Exports:
@@ -16,6 +16,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { Hero } from "@/components/sections/hero";
 import { Ecosystem } from "@/components/sections/ecosystem";
 import { Philosophy } from "@/components/sections/philosophy";
+import { Story } from "@/components/sections/story";
 import { Principles } from "@/components/sections/principles";
 import { Contact } from "@/components/sections/contact";
 import { siteConfig } from "@/lib/site";
@@ -47,6 +48,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <Hero />
         <Ecosystem />
         <Philosophy />
+        <Story />
         <Principles />
         <Contact />
       </main>
