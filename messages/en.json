@@ -274,6 +274,36 @@
       "p3": "Every Ish product takes one domain of that world and gives it structure. Not motivation — systems. The world turns; the disciplined man is still, and in command of it.",
       "p4": "The system is <blue>blue</blue>. The man is <gold>gold</gold>."
     },
+    "story": {
+      "eyebrow": "Our story",
+      "heading": "From one campus problem to a company.",
+      "m1": {
+        "date": "February 2026",
+        "title": "IshRize",
+        "body": "It started on campus: fair, fraud-proof attendance that students and lecturers could trust."
+      },
+      "m2": {
+        "date": "February 2026",
+        "title": "IshGospel",
+        "body": "Two weeks later, the same idea met faith: a daily system for Bible, prayer and reflection."
+      },
+      "m3": {
+        "date": "June 2026",
+        "title": "ISH Workout",
+        "body": "Then the body: runs, habits and meals, kept private on your device."
+      },
+      "m4": {
+        "date": "July 2026",
+        "title": "IshVerse",
+        "body": "The products became one company, with one name and one standard."
+      },
+      "m5": {
+        "date": "November 2026",
+        "title": "IshBloom",
+        "body": "And room to rest: a calm puzzle game that plays fair."
+      },
+      "closing": "Different parts of life. One belief: structure builds people."
+    },
     "principles": {
       "eyebrow": "Principles",
       "heading": "What every Ish system believes.",
