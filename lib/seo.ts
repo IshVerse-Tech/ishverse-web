@@ -17,11 +17,12 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/lib/site";
 import { bloomConfig } from "@/lib/bloom";
+import { nephoConfig } from "@/lib/nepho";
 import { workoutConfig } from "@/lib/workout";
 import { gospelConfig } from "@/lib/gospel";
 import { rizeConfig } from "@/lib/rize";
 
-export type ProductKey = "company" | "bloom" | "workout" | "gospel" | "rize";
+export type ProductKey = "company" | "bloom" | "workout" | "gospel" | "rize" | "nepho";
 
 type Preset = {
   siteName: string;
@@ -47,6 +48,12 @@ const PRESETS: Record<ProductKey, Preset> = {
     siteName: workoutConfig.name,
     origin: workoutConfig.url,
     image: { url: `${workoutConfig.url}/workout/icon.png`, width: 1024, height: 1024 },
+    card: "summary",
+  },
+  nepho: {
+    siteName: nephoConfig.name,
+    origin: nephoConfig.url,
+    image: { url: `${nephoConfig.url}/nepho/icon.png`, width: 1024, height: 1024 },
     card: "summary",
   },
   gospel: {

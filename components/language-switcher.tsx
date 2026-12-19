@@ -38,7 +38,7 @@ const LANGUAGES: LangMeta[] = [
   { code: "pt", flag: "🇵🇹", nativeName: "Português", englishName: "Portuguese" },
 ];
 
-const PRODUCT_SUBDOMAINS = new Set(["gospel", "rize", "workout", "bloom"]);
+const PRODUCT_SUBDOMAINS = new Set(["gospel", "rize", "workout", "bloom", "nepho"]);
 
 const LIST_PLACEMENT = {
   header: "right-0 top-full mt-1.5",

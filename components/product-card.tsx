@@ -4,7 +4,7 @@
  * Every product has a working landing-page link, independently of app release status.
  * Exports: LocalizedProduct, ProductCard
  */
-import { ArrowUpRight, BookOpen, CalendarDays, Dumbbell, Hexagon } from "lucide-react";
+import { ArrowUpRight, BookOpen, CalendarDays, Dumbbell, Hexagon, Timer } from "lucide-react";
 import type { Product } from "@/lib/site";
 import { ProductDestination } from "./product-destination";
 export type LocalizedProduct = {
@@ -17,7 +17,13 @@ export type LocalizedProduct = {
   availability: string;
   visit: string;
 };
-const icons = { gospel: BookOpen, rize: CalendarDays, workout: Dumbbell, bloom: Hexagon };
+const icons = {
+  gospel: BookOpen,
+  rize: CalendarDays,
+  workout: Dumbbell,
+  bloom: Hexagon,
+  nepho: Timer,
+};
 
 export function ProductCard({ product }: { product: LocalizedProduct }) {
   const Icon = icons[product.id];
