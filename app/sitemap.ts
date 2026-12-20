@@ -161,7 +161,7 @@ const ENTRIES: Entry[] = [
     path: "/privacy",
     changeFrequency: "yearly",
     priority: 0.3,
-    localized: false,
+    localized: true,
   },
 ];
 

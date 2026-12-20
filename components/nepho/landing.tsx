@@ -120,7 +120,7 @@ export function NephoLanding() {
         </div>
         <div>
           <h2 className="text-2xl font-semibold">{t("faqTitle")}</h2>
-          {[0, 1, 2].map((i) => (
+          {[0, 1, 2, 3].map((i) => (
             <details key={i} className="border-b border-divider py-5">
               <summary className="cursor-pointer font-medium">{t(`faq.${i}.q`)}</summary>
               <p className="mt-3 leading-relaxed text-fg">{t(`faq.${i}.a`)}</p>
