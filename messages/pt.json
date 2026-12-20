@@ -267,7 +267,7 @@
       "bloomAvailability": "App iOS · disponível na App Store",
       "nephoDomain": "Foco e bem-estar digital",
       "nephoLine": "Sessões de foco para recuperar sua atenção.",
-      "nephoAvailability": "iPhone e iPad · em desenvolvimento"
+      "nephoAvailability": "iPhone, iPad e Mac · em desenvolvimento"
     },
     "philosophy": {
       "eyebrow": "O nome",
@@ -834,13 +834,13 @@
     "menu": "Menu",
     "allProducts": "Todos os produtos IshVerse",
     "title": "Recupere sua atenção.",
-    "description": "O IshNepho é um app de foco sereno. Escolha o que merece sua atenção, inicie um cronômetro, bloqueie os apps que distraem você e volte quando se perder.",
-    "availability": "Para iPhone e iPad · Em desenvolvimento, ainda não está na App Store",
+    "description": "O IshNepho é um app de foco sereno para iPhone, iPad e Mac. Escolha o que merece sua atenção, inicie um cronômetro e volte quando se perder. No iPhone e no iPad, ele também pode bloquear os apps que distraem você.",
+    "availability": "Para iPhone, iPad e Mac · Em desenvolvimento, ainda não está na App Store",
     "trust1": "Sem conta",
     "trust2": "Os registros ficam no seu aparelho",
     "trust3": "Saída urgente sempre disponível",
     "featuresTitle": "Feito para voltar, não para punir.",
-    "nativeNote": "Sem sequências a perder e sem culpa. O bloqueio de apps é opcional e usa o Tempo de Uso da Apple.",
+    "nativeNote": "Sem sequências a perder e sem culpa. O bloqueio de apps é opcional, funciona no iPhone e no iPad e usa o Tempo de Uso da Apple. O app para Mac é um cronômetro com lembretes de apps opcionais.",
     "cards": [
       {
         "title": "Sessões de foco",
@@ -848,7 +848,7 @@
       },
       {
         "title": "Bloqueio de apps",
-        "body": "Escolha os apps bloqueados durante uma sessão."
+        "body": "No iPhone e no iPad, escolha os apps bloqueados durante uma sessão."
       },
       {
         "title": "Voltar ao foco",
@@ -864,11 +864,11 @@
       },
       {
         "title": "Perfis de apps",
-        "body": "Mantenha grupos de apps para tipos diferentes de trabalho."
+        "body": "No iPhone e no iPad, mantenha grupos de apps para tipos diferentes de trabalho."
       }
     ],
     "levelsTitle": "Escolha a firmeza da sessão.",
-    "levelsIntro": "Escolha um nível antes de começar. A saída urgente está disponível em todos.",
+    "levelsIntro": "No iPhone e no iPad, escolha um nível antes de começar. A saída urgente está disponível em todos.",
     "levels": [
       {
         "title": "Watch",
@@ -892,7 +892,7 @@
       },
       {
         "title": "Inicie o cronômetro",
-        "body": "Bloqueie os apps escolhidos ou use só o cronômetro."
+        "body": "Bloqueie os apps escolhidos no iPhone e no iPad ou use só o cronômetro."
       },
       {
         "title": "Volte e reflita",
@@ -914,6 +914,10 @@
       {
         "q": "Posso sair em uma emergência?",
         "a": "Sim. A saída urgente está disponível em toda sessão protegida."
+      },
+      {
+        "q": "Existe um app para Mac?",
+        "a": "Sim, está em desenvolvimento. É um cronômetro de foco com lembretes de apps opcionais. Ele não bloqueia apps nem sincroniza com o iPhone ou o iPad."
       }
     ],
     "ctaTitle": "Dê atenção a uma coisa só.",
@@ -922,7 +926,7 @@
     "supportTitle": "Como podemos ajudar?",
     "supportIntro": "Para dúvidas sobre o app ou problemas técnicos, fale com nossa equipe de suporte.",
     "emailAction": "Enviar e-mail",
-    "include": "Informe seu aparelho, versão do iOS, versão do app e o que aconteceu. Não envie o texto das suas tarefas, capturas do Tempo de Uso, senhas ou outras informações sensíveis.",
+    "include": "Informe seu aparelho, versão do iOS ou macOS, versão do app e o que aconteceu. Não envie o texto das suas tarefas, capturas do Tempo de Uso, senhas ou outras informações sensíveis.",
     "help": [
       {
         "title": "Os apps continuam bloqueados",
@@ -934,12 +938,54 @@
       },
       {
         "title": "Remover dados",
-        "body": "Apague o histórico ou redefina o app em Recuperação. Excluir o app remove seus dados locais."
+        "body": "No iPhone e no iPad, apague o histórico ou redefina o app em Recuperação; excluir o app remove seus dados locais. No Mac, apague o histórico em Ajustes."
       }
     ],
     "screenAlt": "Tela Hoje do IshNepho com um cronômetro de estudo de 25 minutos",
-    "screenCaption": "App iOS real · simulador com dados de exemplo",
+    "screenCaption": "App real para iPhone · simulador com dados de exemplo",
     "refocusAlt": "Painel de retorno ao foco com a frase de retorno",
-    "insightsAlt": "Estatísticas da semana com tempo de foco, sessões e retornos"
+    "insightsAlt": "Estatísticas da semana com tempo de foco, sessões e retornos",
+    "policy": {
+      "title": "Política de privacidade",
+      "updated": "Última atualização: 20 de dezembro de 2026",
+      "sections": [
+        {
+          "title": "Abrangência",
+          "body": "Esta política descreve o app IshNepho para iPhone, iPad e Mac, oferecido sob a marca IshVerse, incluindo a extensão de Tempo de Uso no iPhone e no iPad. O app está em desenvolvimento. Este site de divulgação é hospedado na Vercel, que processa as solicitações e informações técnicas de conexão para entregar o site."
+        },
+        {
+          "title": "Registros no iPhone e no iPad",
+          "body": "O IshNepho guarda suas sessões de foco no seu aparelho: as tarefas, frases de retorno e ideias guardadas que você escreve, a intenção e o nível de proteção escolhidos, os horários e retornos de cada sessão, suas respostas opcionais sobre o progresso e como você se sente, seus perfis de apps, suas respostas iniciais e seus ajustes. Não é preciso ter conta. O app não tem recursos de rede, não envia esses registros à IshVerse nem a ninguém e não inclui SDKs de publicidade ou análise. Os backups do aparelho podem incluir dados do app conforme seus ajustes da Apple."
+        },
+        {
+          "title": "Acesso ao Tempo de Uso no iPhone e no iPad",
+          "body": "O bloqueio de apps é opcional e usa as estruturas de Tempo de Uso da Apple. O IshNepho pede essa permissão somente quando você ativa a proteção. Os apps escolhidos são representados por identificadores privados emitidos pela Apple; o app não os converte em nomes. O IshNepho não coleta nem transmite seu uso de apps ou histórico do Tempo de Uso. A seleção e o estado atual da proteção ficam no seu aparelho, compartilhados entre o app e sua extensão de Tempo de Uso."
+        },
+        {
+          "title": "IshNepho no Mac",
+          "body": "O app para Mac é um cronômetro de foco. Ele não bloqueia apps e não usa o Tempo de Uso. Ele guarda suas sessões no seu Mac: as tarefas, frases de retorno e ideias guardadas que você escreve, os horários e retornos de cada sessão e seus ajustes. Os lembretes de apps vêm desativados. Se você os ativar e escolher apps, somente os nomes e identificadores de pacote são salvos. Durante uma sessão, o IshNepho percebe quando você muda para um desses apps para mostrar um lembrete; ele não fecha o app nem registra a troca. O app para Mac não tem recursos de rede e não sincroniza com o iPhone ou o iPad. Os backups do seu Mac podem incluir dados do app."
+        },
+        {
+          "title": "Notificações",
+          "body": "Os lembretes no iPhone e no iPad são opcionais, agendados no seu aparelho, e a permissão só é pedida quando você ativa um. O texto do lembrete nunca inclui sua tarefa. Você pode gerenciar as notificações nos Ajustes do aparelho."
+        },
+        {
+          "title": "Diagnóstico",
+          "body": "O app grava registros técnicos limitados, como um tipo de evento ou código de erro, no log do sistema do seu aparelho. Eles não incluem suas tarefas, frases de retorno ou apps escolhidos, e o IshNepho não os envia a lugar nenhum."
+        },
+        {
+          "title": "Excluir seus dados",
+          "body": "No iPhone e no iPad, você pode apagar sessões individuais ou todo o histórico no app. Redefinir o IshNepho apaga o histórico, os perfis, sua seleção de apps e os ajustes, e remove as restrições. A redefinição não desativa o acesso ao Tempo de Uso, que tem controle próprio no app, nem altera os registros de Tempo de Uso da Apple. Excluir o app remove seus dados locais. No Mac, você pode apagar sessões individuais ou, em Ajustes, todas as sessões concluídas e suas notas. Excluir o app do Mac pode deixar os dados no seu Mac, então apague o histórico antes."
+        },
+        {
+          "title": "Falar com o suporte",
+          "body": "Se você escrever para support@ishverse.com, receberemos seu endereço de e-mail, a mensagem e os anexos que você decidir enviar. Usamos essas informações para responder. Não envie capturas dos seus dados de Tempo de Uso nem o texto das suas tarefas. Você pode pedir a exclusão da correspondência de suporte, respeitadas as exigências de retenção aplicáveis."
+        },
+        {
+          "title": "Alterações e perguntas",
+          "body": "Atualizaremos esta página quando as práticas de dados do app mudarem. Para perguntas sobre esta política, escreva para support@ishverse.com."
+        }
+      ]
+    }
   }
 }

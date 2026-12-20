@@ -267,7 +267,7 @@
       "bloomAvailability": "iOS app · on the App Store",
       "nephoDomain": "Focus & digital wellbeing",
       "nephoLine": "Focus sessions that help you reclaim your attention.",
-      "nephoAvailability": "iPhone and iPad · in development"
+      "nephoAvailability": "iPhone, iPad and Mac · in development"
     },
     "philosophy": {
       "eyebrow": "The name",
@@ -834,13 +834,13 @@
     "menu": "Menu",
     "allProducts": "All IshVerse products",
     "title": "Reclaim your attention.",
-    "description": "IshNepho is a calm focus app. Choose what deserves your attention, set a timer, block the apps that pull you away, and return when you drift.",
-    "availability": "For iPhone and iPad · In development, not yet on the App Store",
+    "description": "IshNepho is a calm focus app for iPhone, iPad and Mac. Choose what deserves your attention, set a timer and return when you drift. On iPhone and iPad it can also block the apps that pull you away.",
+    "availability": "For iPhone, iPad and Mac · In development, not yet on the App Store",
     "trust1": "No account",
     "trust2": "Records stay on your device",
     "trust3": "Urgent exit always available",
     "featuresTitle": "Built around returning, not punishment.",
-    "nativeNote": "No streaks to lose and no shaming. App blocking is optional and uses Apple’s Screen Time.",
+    "nativeNote": "No streaks to lose and no shaming. App blocking is optional, works on iPhone and iPad, and uses Apple’s Screen Time. The Mac app is a focus timer with optional app reminders.",
     "cards": [
       {
         "title": "Focus sessions",
@@ -848,7 +848,7 @@
       },
       {
         "title": "App blocking",
-        "body": "Choose the apps to block while a session runs."
+        "body": "On iPhone and iPad, choose the apps to block while a session runs."
       },
       {
         "title": "Return to focus",
@@ -864,11 +864,11 @@
       },
       {
         "title": "App profiles",
-        "body": "Keep named sets of apps for different kinds of work."
+        "body": "On iPhone and iPad, keep named sets of apps for different kinds of work."
       }
     ],
     "levelsTitle": "Choose how firm a session is.",
-    "levelsIntro": "Pick a level before you start. Urgent exit is available at every level.",
+    "levelsIntro": "On iPhone and iPad, pick a level before you start. Urgent exit is available at every level.",
     "levels": [
       {
         "title": "Watch",
@@ -892,7 +892,7 @@
       },
       {
         "title": "Start the timer",
-        "body": "Block chosen apps, or use the timer on its own."
+        "body": "Block chosen apps on iPhone and iPad, or use the timer on its own."
       },
       {
         "title": "Return and reflect",
@@ -914,6 +914,10 @@
       {
         "q": "Can I get out in an emergency?",
         "a": "Yes. Urgent exit is available in every protected session."
+      },
+      {
+        "q": "Is there a Mac app?",
+        "a": "Yes, it is in development. It is a focus timer with optional app reminders. It does not block apps or sync with iPhone or iPad."
       }
     ],
     "ctaTitle": "Give one thing your attention.",
@@ -922,7 +926,7 @@
     "supportTitle": "How can we help?",
     "supportIntro": "For app questions or a technical issue, contact our support team.",
     "emailAction": "Email support",
-    "include": "Tell us your device, iOS version, app version and what happened. Please do not send your task text, Screen Time screenshots, passwords or other sensitive information.",
+    "include": "Tell us your device, iOS or macOS version, app version and what happened. Please do not send your task text, Screen Time screenshots, passwords or other sensitive information.",
     "help": [
       {
         "title": "Apps stay blocked",
@@ -934,12 +938,54 @@
       },
       {
         "title": "Removing data",
-        "body": "Delete history or reset the app from Recovery. Deleting the app removes its local data."
+        "body": "On iPhone and iPad, delete history or reset the app from Recovery; deleting the app removes its local data. On Mac, delete history in Settings."
       }
     ],
     "screenAlt": "IshNepho Today screen with a 25-minute study timer",
-    "screenCaption": "Actual iOS app · simulator with sample data",
+    "screenCaption": "Actual iPhone app · simulator with sample data",
     "refocusAlt": "Return to focus sheet showing a Return Line",
-    "insightsAlt": "Weekly insights with focus time, sessions and returns"
+    "insightsAlt": "Weekly insights with focus time, sessions and returns",
+    "policy": {
+      "title": "Privacy policy",
+      "updated": "Last updated: December 20, 2026",
+      "sections": [
+        {
+          "title": "Scope",
+          "body": "This policy describes the IshNepho app for iPhone, iPad and Mac, provided under the IshVerse brand, including the Screen Time extension on iPhone and iPad. The app is in development. This marketing website is hosted on Vercel, which processes requests and technical connection information to deliver the site."
+        },
+        {
+          "title": "Records on iPhone and iPad",
+          "body": "IshNepho stores your focus sessions on your device: the tasks, Return Lines and parked thoughts you write, the intention and protection level you choose, session times and returns, your optional answers about progress and how you feel, your app profiles, your introduction answers and your settings. No account is required. The app has no network features, does not send these records to IshVerse or anyone else, and does not include advertising or analytics SDKs. Device backups may include app data according to your Apple settings."
+        },
+        {
+          "title": "Screen Time access on iPhone and iPad",
+          "body": "App blocking is optional and uses Apple’s Screen Time frameworks. IshNepho asks for this permission only when you turn protection on. The apps you choose are represented by private tokens issued by Apple; the app does not convert them into app names. IshNepho does not collect or transmit your app usage or Screen Time history. The selection and the current protection state stay on your device, shared between the app and its Screen Time extension."
+        },
+        {
+          "title": "IshNepho on Mac",
+          "body": "The Mac app is a focus timer. It does not block apps and does not use Screen Time. It stores your focus sessions on your Mac: the tasks, Return Lines and parked thoughts you write, session times and returns, and your settings. App nudges are off by default. If you turn them on and choose apps, only their names and bundle identifiers are saved. While a session is running, IshNepho notices when you switch to one of those apps so it can show a reminder; it does not close the app or keep a record of the switch. The Mac app has no network features and does not sync with iPhone or iPad. Backups of your Mac may include app data."
+        },
+        {
+          "title": "Notifications",
+          "body": "Reminders on iPhone and iPad are optional, scheduled on your device, and permission is requested only when you turn one on. Reminder text never includes your task. You can manage notification permissions in your device’s Settings."
+        },
+        {
+          "title": "Diagnostics",
+          "body": "The app writes limited technical entries, such as an event type or error code, to the system log on your device. They do not include your tasks, Return Lines or app selections, and IshNepho does not send them anywhere."
+        },
+        {
+          "title": "Deleting your data",
+          "body": "On iPhone and iPad, you can delete individual sessions or all session history in the app. Reset IshNepho deletes history, app profiles, your app selection and settings, and removes restrictions. Reset does not turn off Screen Time access, which has its own control in the app, and does not change Apple’s own Screen Time records. Deleting the app removes its local data. On Mac, you can delete individual sessions, or all finished sessions and their notes in Settings. Deleting the Mac app may leave its data on your Mac, so delete your history first."
+        },
+        {
+          "title": "Contacting support",
+          "body": "If you email support@ishverse.com, we receive your email address, message and any attachments you choose to send. We use that information to respond to your request. Please do not send screenshots of your Screen Time data or the text of your tasks. You may contact us to request deletion of support correspondence, subject to any applicable retention requirements."
+        },
+        {
+          "title": "Changes and questions",
+          "body": "We will update this page when the app’s data practices change. For questions about this policy, contact support@ishverse.com."
+        }
+      ]
+    }
   }
 }

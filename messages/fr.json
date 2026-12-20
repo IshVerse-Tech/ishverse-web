@@ -267,7 +267,7 @@
       "bloomAvailability": "Application iOS · disponible sur l’App Store",
       "nephoDomain": "Concentration et bien-être numérique",
       "nephoLine": "Des sessions de concentration pour reprendre votre attention.",
-      "nephoAvailability": "iPhone et iPad · en développement"
+      "nephoAvailability": "iPhone, iPad et Mac · en développement"
     },
     "philosophy": {
       "eyebrow": "Le nom",
@@ -834,13 +834,13 @@
     "menu": "Menu",
     "allProducts": "Tous les produits IshVerse",
     "title": "Reprenez votre attention.",
-    "description": "IshNepho est une application de concentration apaisée. Choisissez ce qui mérite votre attention, lancez un minuteur, bloquez les applications qui vous détournent et revenez quand vous décrochez.",
-    "availability": "Pour iPhone et iPad · En développement, pas encore sur l’App Store",
+    "description": "IshNepho est une application de concentration apaisée pour iPhone, iPad et Mac. Choisissez ce qui mérite votre attention, lancez un minuteur et revenez quand vous décrochez. Sur iPhone et iPad, elle peut aussi bloquer les applications qui vous détournent.",
+    "availability": "Pour iPhone, iPad et Mac · En développement, pas encore sur l’App Store",
     "trust1": "Sans compte",
     "trust2": "Vos données restent sur l’appareil",
     "trust3": "Sortie d’urgence toujours disponible",
     "featuresTitle": "Conçue pour revenir, pas pour punir.",
-    "nativeNote": "Aucune série à perdre, aucun reproche. Le blocage d’applications est facultatif et s’appuie sur Temps d’écran d’Apple.",
+    "nativeNote": "Aucune série à perdre, aucun reproche. Le blocage d’applications est facultatif, fonctionne sur iPhone et iPad et s’appuie sur Temps d’écran d’Apple. L’application Mac est un minuteur avec des rappels d’applications facultatifs.",
     "cards": [
       {
         "title": "Sessions de concentration",
@@ -848,7 +848,7 @@
       },
       {
         "title": "Blocage d’applications",
-        "body": "Choisissez les applications bloquées pendant une session."
+        "body": "Sur iPhone et iPad, choisissez les applications bloquées pendant une session."
       },
       {
         "title": "Revenir à l’essentiel",
@@ -864,11 +864,11 @@
       },
       {
         "title": "Profils d’applications",
-        "body": "Enregistrez des groupes d’applications selon le type de travail."
+        "body": "Sur iPhone et iPad, enregistrez des groupes d’applications selon le type de travail."
       }
     ],
     "levelsTitle": "Choisissez la fermeté de la session.",
-    "levelsIntro": "Choisissez un niveau avant de commencer. La sortie d’urgence reste disponible à tous les niveaux.",
+    "levelsIntro": "Sur iPhone et iPad, choisissez un niveau avant de commencer. La sortie d’urgence reste disponible à tous les niveaux.",
     "levels": [
       {
         "title": "Watch",
@@ -892,7 +892,7 @@
       },
       {
         "title": "Lancez le minuteur",
-        "body": "Bloquez les applications choisies, ou utilisez seulement le minuteur."
+        "body": "Bloquez les applications choisies sur iPhone et iPad, ou utilisez seulement le minuteur."
       },
       {
         "title": "Revenez et faites le point",
@@ -914,6 +914,10 @@
       {
         "q": "Puis-je sortir en cas d’urgence ?",
         "a": "Oui. La sortie d’urgence est disponible dans toute session protégée."
+      },
+      {
+        "q": "Existe-t-il une application Mac ?",
+        "a": "Oui, elle est en développement. C’est un minuteur de concentration avec des rappels d’applications facultatifs. Elle ne bloque aucune application et ne se synchronise pas avec l’iPhone ou l’iPad."
       }
     ],
     "ctaTitle": "Accordez votre attention à une seule chose.",
@@ -922,7 +926,7 @@
     "supportTitle": "Comment pouvons-nous vous aider ?",
     "supportIntro": "Pour une question sur l’application ou un problème technique, contactez notre équipe.",
     "emailAction": "Écrire à l’assistance",
-    "include": "Indiquez votre appareil, la version d’iOS, la version de l’application et ce qui s’est passé. N’envoyez pas le texte de vos tâches, de captures de Temps d’écran, de mots de passe ni d’autres informations sensibles.",
+    "include": "Indiquez votre appareil, la version d’iOS ou de macOS, la version de l’application et ce qui s’est passé. N’envoyez pas le texte de vos tâches, de captures de Temps d’écran, de mots de passe ni d’autres informations sensibles.",
     "help": [
       {
         "title": "Des applications restent bloquées",
@@ -934,12 +938,54 @@
       },
       {
         "title": "Supprimer les données",
-        "body": "Effacez l’historique ou réinitialisez l’application depuis Récupération. Supprimer l’application efface ses données locales."
+        "body": "Sur iPhone et iPad, effacez l’historique ou réinitialisez l’application depuis Récupération ; la supprimer efface ses données locales. Sur Mac, effacez l’historique dans les réglages."
       }
     ],
     "screenAlt": "Écran Aujourd’hui d’IshNepho avec un minuteur d’étude de 25 minutes",
-    "screenCaption": "Application iOS réelle · simulateur avec données d’exemple",
+    "screenCaption": "Application iPhone réelle · simulateur avec données d’exemple",
     "refocusAlt": "Panneau de retour affichant une phrase de retour",
-    "insightsAlt": "Statistiques de la semaine : temps de concentration, sessions et retours"
+    "insightsAlt": "Statistiques de la semaine : temps de concentration, sessions et retours",
+    "policy": {
+      "title": "Politique de confidentialité",
+      "updated": "Dernière mise à jour : 20 décembre 2026",
+      "sections": [
+        {
+          "title": "Champ d’application",
+          "body": "Cette politique décrit l’application IshNepho pour iPhone, iPad et Mac, proposée sous la marque IshVerse, y compris l’extension Temps d’écran sur iPhone et iPad. L’application est en développement. Ce site de présentation est hébergé par Vercel, qui traite les requêtes et les informations techniques de connexion pour le diffuser."
+        },
+        {
+          "title": "Données sur iPhone et iPad",
+          "body": "IshNepho enregistre vos sessions de concentration sur votre appareil : les tâches, phrases de retour et idées mises de côté que vous écrivez, l’intention et le niveau de protection choisis, les horaires et retours de chaque session, vos réponses facultatives sur votre progression et votre ressenti, vos profils d’applications, vos réponses de départ et vos réglages. Aucun compte n’est nécessaire. L’application n’a aucune fonction réseau, n’envoie ces données ni à IshVerse ni à personne d’autre, et n’intègre aucun SDK publicitaire ou d’analyse. Les sauvegardes de l’appareil peuvent inclure les données de l’application selon vos réglages Apple."
+        },
+        {
+          "title": "Accès à Temps d’écran sur iPhone et iPad",
+          "body": "Le blocage d’applications est facultatif et s’appuie sur les frameworks Temps d’écran d’Apple. IshNepho demande cette autorisation uniquement lorsque vous activez la protection. Les applications choisies sont représentées par des jetons privés émis par Apple ; l’application ne les convertit pas en noms. IshNepho ne collecte ni ne transmet votre utilisation des applications ou votre historique Temps d’écran. La sélection et l’état de la protection restent sur votre appareil, partagés entre l’application et son extension Temps d’écran."
+        },
+        {
+          "title": "IshNepho sur Mac",
+          "body": "L’application Mac est un minuteur de concentration. Elle ne bloque aucune application et n’utilise pas Temps d’écran. Elle enregistre vos sessions sur votre Mac : les tâches, phrases de retour et idées mises de côté que vous écrivez, les horaires et retours de chaque session, et vos réglages. Les rappels d’applications sont désactivés par défaut. Si vous les activez et choisissez des applications, seuls leurs noms et identifiants de paquet sont enregistrés. Pendant une session, IshNepho détecte le passage à l’une de ces applications pour afficher un rappel ; il ne la ferme pas et ne conserve aucune trace du changement. L’application Mac n’a aucune fonction réseau et ne se synchronise pas avec l’iPhone ou l’iPad. Les sauvegardes de votre Mac peuvent inclure les données de l’application."
+        },
+        {
+          "title": "Notifications",
+          "body": "Les rappels sur iPhone et iPad sont facultatifs, programmés sur votre appareil, et l’autorisation n’est demandée que lorsque vous en activez un. Le texte du rappel ne contient jamais votre tâche. Vous pouvez gérer les notifications dans les réglages de votre appareil."
+        },
+        {
+          "title": "Diagnostics",
+          "body": "L’application écrit des entrées techniques limitées, comme un type d’événement ou un code d’erreur, dans le journal système de votre appareil. Elles ne contiennent ni vos tâches, ni vos phrases de retour, ni les applications choisies, et IshNepho ne les envoie nulle part."
+        },
+        {
+          "title": "Suppression de vos données",
+          "body": "Sur iPhone et iPad, vous pouvez supprimer des sessions une à une ou tout l’historique dans l’application. La réinitialisation d’IshNepho efface l’historique, les profils, votre sélection d’applications et les réglages, et lève les restrictions. Elle ne désactive pas l’accès à Temps d’écran, qui dispose de sa propre commande dans l’application, et ne modifie pas les données Temps d’écran d’Apple. Supprimer l’application efface ses données locales. Sur Mac, vous pouvez supprimer des sessions une à une ou, dans les réglages, toutes les sessions terminées et leurs notes. Supprimer l’application Mac peut laisser ses données sur votre Mac ; effacez donc d’abord l’historique."
+        },
+        {
+          "title": "Contacter l’assistance",
+          "body": "Si vous écrivez à support@ishverse.com, nous recevons votre adresse e-mail, votre message et les pièces jointes que vous choisissez d’envoyer. Nous utilisons ces informations pour vous répondre. N’envoyez pas de captures de vos données Temps d’écran ni le texte de vos tâches. Vous pouvez demander la suppression de vos échanges avec l’assistance, sous réserve des obligations de conservation applicables."
+        },
+        {
+          "title": "Modifications et questions",
+          "body": "Nous mettrons cette page à jour lorsque les pratiques de l’application en matière de données changeront. Pour toute question, écrivez à support@ishverse.com."
+        }
+      ]
+    }
   }
 }
