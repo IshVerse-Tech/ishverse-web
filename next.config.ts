@@ -31,7 +31,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/:path((?:bloom|brand|gospel|workout)/.*\\.(?:png|jpe?g|svg|webp))",
+        source: "/:path((?:bloom|brand|gospel|nepho|workout)/.*\\.(?:png|jpe?g|svg|webp))",
         headers: [{ key: "Cache-Control", value: "public, max-age=604800" }],
       },
     ];

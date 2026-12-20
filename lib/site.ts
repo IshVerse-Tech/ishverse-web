@@ -13,7 +13,7 @@
 
 /** `id` keys this product's copy in `company.products` (`<id>Domain`, …). */
 export type Product = {
-  id: "gospel" | "rize" | "workout" | "bloom";
+  id: "gospel" | "rize" | "workout" | "bloom" | "nepho";
   name: string;
   wordmark: { strong: string; light: string };
   domain: string;
@@ -72,6 +72,16 @@ export const siteConfig = {
       href: "https://bloom.ishverse.com",
       path: "/bloom",
       status: "live",
+    },
+    {
+      id: "nepho",
+      name: "IshNepho",
+      wordmark: { strong: "ISH", light: "NEPHO" },
+      domain: "Focus & digital wellbeing",
+      oneLiner: "Focus sessions that help you reclaim your attention.",
+      href: "https://nepho.ishverse.com",
+      path: "/nepho",
+      status: "soon",
     },
   ] as Product[],
 } as const;

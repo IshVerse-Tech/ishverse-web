@@ -142,6 +142,27 @@ const ENTRIES: Entry[] = [
     priority: 0.3,
     localized: false,
   },
+  {
+    host: "nepho.ishverse.com",
+    path: "",
+    changeFrequency: "monthly",
+    priority: 0.9,
+    localized: true,
+  },
+  {
+    host: "nepho.ishverse.com",
+    path: "/support",
+    changeFrequency: "monthly",
+    priority: 0.5,
+    localized: true,
+  },
+  {
+    host: "nepho.ishverse.com",
+    path: "/privacy",
+    changeFrequency: "yearly",
+    priority: 0.3,
+    localized: true,
+  },
 ];
 
 const url = (host: string, locale: string, path: string) =>
