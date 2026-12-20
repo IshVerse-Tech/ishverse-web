@@ -18,7 +18,7 @@ const subscribe = () => () => {};
 const getServerSnapshot = () => "";
 const getSnapshot = () => window.location.hostname;
 
-export type ProductId = "workout" | "bloom" | "rize" | "gospel";
+export type ProductId = "workout" | "bloom" | "rize" | "gospel" | "nepho";
 
 export function ProductLink({
   product,

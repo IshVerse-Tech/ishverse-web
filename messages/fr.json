@@ -225,7 +225,7 @@
   "company": {
     "meta": {
       "title": "Des systèmes pour une croissance intentionnelle.",
-      "description": "Des outils pour la formation spirituelle, la planification des établissements, l’activité physique quotidienne et le jeu apaisant. Découvrez IshGospel, IshRize, ISH Workout et IshBloom : chacun répond à un domaine de la vie."
+      "description": "Des outils pour la formation spirituelle, la planification des établissements, l’activité physique quotidienne et le jeu apaisant. Découvrez IshGospel, IshRize, ISH Workout, IshBloom et IshNepho : chacun répond à un domaine de la vie."
     },
     "nav": {
       "products": "Produits",
@@ -247,7 +247,7 @@
     "products": {
       "eyebrow": "Produits",
       "heading": "Trouvez le système adapté à votre journée.",
-      "sub": "Quatre produits, quatre vocations. Découvrez leurs fonctionnalités et leur disponibilité actuelle.",
+      "sub": "Cinq produits, cinq vocations. Découvrez leurs fonctionnalités et leur disponibilité actuelle.",
       "visit": "Visiter {name}",
       "live": "Disponible",
       "soon": "Bientôt",
@@ -262,7 +262,10 @@
       "workoutAvailability": "App iOS · sortie en attente",
       "bloomDomain": "Puzzle apaisant",
       "bloomLine": "Un jeu de puzzle hexagonal pour la concentration et le calme.",
-      "bloomAvailability": "Application iOS · disponible sur l’App Store"
+      "bloomAvailability": "Application iOS · disponible sur l’App Store",
+      "nephoDomain": "Concentration et bien-être numérique",
+      "nephoLine": "Des sessions de concentration pour reprendre votre attention.",
+      "nephoAvailability": "iPhone et iPad · en développement"
     },
     "philosophy": {
       "eyebrow": "Le nom",
@@ -746,5 +749,124 @@
         "body": "La version 1.1 affiche des publicités de Google. Lorsque c’est requis, vous pouvez revoir vos choix de confidentialité dans l’application. Consultez la politique de confidentialité pour plus de détails."
       }
     ]
+  },
+  "nepho": {
+    "skip": "Aller au contenu",
+    "navigation": "Navigation principale",
+    "footer": "Navigation de pied de page",
+    "family": "Fait partie de l’écosystème IshVerse",
+    "features": "Fonctionnalités",
+    "support": "Assistance",
+    "privacy": "Politique de confidentialité",
+    "menu": "Menu",
+    "allProducts": "Tous les produits IshVerse",
+    "title": "Reprenez votre attention.",
+    "description": "IshNepho est une application de concentration apaisée. Choisissez ce qui mérite votre attention, lancez un minuteur, bloquez les applications qui vous détournent et revenez quand vous décrochez.",
+    "availability": "Pour iPhone et iPad · En développement, pas encore sur l’App Store",
+    "trust1": "Sans compte",
+    "trust2": "Vos données restent sur l’appareil",
+    "trust3": "Sortie d’urgence toujours disponible",
+    "featuresTitle": "Conçue pour revenir, pas pour punir.",
+    "nativeNote": "Aucune série à perdre, aucun reproche. Le blocage d’applications est facultatif et s’appuie sur Temps d’écran d’Apple.",
+    "cards": [
+      {
+        "title": "Sessions de concentration",
+        "body": "Nommez une tâche, choisissez une durée et commencez."
+      },
+      {
+        "title": "Blocage d’applications",
+        "body": "Choisissez les applications bloquées pendant une session."
+      },
+      {
+        "title": "Revenir à l’essentiel",
+        "body": "Quand vous décrochez, relisez votre phrase de retour et reprenez."
+      },
+      {
+        "title": "Mettre une idée de côté",
+        "body": "Notez une idée pour plus tard sans quitter la session."
+      },
+      {
+        "title": "Statistiques",
+        "body": "Consultez aujourd’hui, les 7 et les 30 derniers jours."
+      },
+      {
+        "title": "Profils d’applications",
+        "body": "Enregistrez des groupes d’applications selon le type de travail."
+      }
+    ],
+    "levelsTitle": "Choisissez la fermeté de la session.",
+    "levelsIntro": "Choisissez un niveau avant de commencer. La sortie d’urgence reste disponible à tous les niveaux.",
+    "levels": [
+      {
+        "title": "Watch",
+        "body": "Confirmez pour arrêter avant la fin."
+      },
+      {
+        "title": "Guard",
+        "body": "Patientez 10 secondes pour arrêter avant la fin."
+      },
+      {
+        "title": "Stand Firm",
+        "body": "Sortie d’urgence uniquement."
+      }
+    ],
+    "routineLabel": "Comment ça marche",
+    "routineTitle": "Une intention à la fois.",
+    "steps": [
+      {
+        "title": "Posez votre intention",
+        "body": "Écrivez la tâche et une courte phrase qui vous ramènera."
+      },
+      {
+        "title": "Lancez le minuteur",
+        "body": "Bloquez les applications choisies, ou utilisez seulement le minuteur."
+      },
+      {
+        "title": "Revenez et faites le point",
+        "body": "Notez vos retours et passez la session en revue à la fin."
+      }
+    ],
+    "privacyTitle": "Ce sur quoi vous travaillez reste à vous.",
+    "privacyBody": "Vos sessions et vos tâches sont stockées sur votre appareil. L’application n’a ni compte, ni outil d’analyse, ni connexion réseau.",
+    "faqTitle": "Avant de commencer",
+    "faq": [
+      {
+        "q": "Puis-je télécharger IshNepho ?",
+        "a": "Pas encore. L’application est en développement. Nous ajouterons le lien App Store dès sa disponibilité."
+      },
+      {
+        "q": "Faut-il forcément bloquer des applications ?",
+        "a": "Non. IshNepho peut servir de simple minuteur."
+      },
+      {
+        "q": "Puis-je sortir en cas d’urgence ?",
+        "a": "Oui. La sortie d’urgence est disponible dans toute session protégée."
+      }
+    ],
+    "ctaTitle": "Accordez votre attention à une seule chose.",
+    "ctaBody": "IshNepho est en développement. Vos questions et retours sont les bienvenus.",
+    "contact": "Contacter l’assistance",
+    "supportTitle": "Comment pouvons-nous vous aider ?",
+    "supportIntro": "Pour une question sur l’application ou un problème technique, contactez notre équipe.",
+    "emailAction": "Écrire à l’assistance",
+    "include": "Indiquez votre appareil, la version d’iOS, la version de l’application et ce qui s’est passé. N’envoyez pas le texte de vos tâches, de captures de Temps d’écran, de mots de passe ni d’autres informations sensibles.",
+    "help": [
+      {
+        "title": "Des applications restent bloquées",
+        "body": "Ouvrez IshNepho et utilisez Récupération dans les réglages pour lever les restrictions."
+      },
+      {
+        "title": "Accès à Temps d’écran",
+        "body": "Le blocage nécessite votre autorisation. Vous pouvez la retirer dans les réglages de l’application."
+      },
+      {
+        "title": "Supprimer les données",
+        "body": "Effacez l’historique ou réinitialisez l’application depuis Récupération. Supprimer l’application efface ses données locales."
+      }
+    ],
+    "screenAlt": "Écran Aujourd’hui d’IshNepho avec un minuteur d’étude de 25 minutes",
+    "screenCaption": "Application iOS réelle · simulateur avec données d’exemple",
+    "refocusAlt": "Panneau de retour affichant une phrase de retour",
+    "insightsAlt": "Statistiques de la semaine : temps de concentration, sessions et retours"
   }
 }
