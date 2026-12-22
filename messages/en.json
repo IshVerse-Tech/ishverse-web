@@ -852,7 +852,7 @@
       },
       {
         "title": "Return to focus",
-        "body": "When you drift, reread your own Return Line and come back."
+        "body": "When you drift, reread your own next step and come back."
       },
       {
         "title": "Park a thought",
@@ -888,7 +888,7 @@
     "steps": [
       {
         "title": "Set your intention",
-        "body": "Write the task and a short line that will bring you back."
+        "body": "Write your next step in a few words."
       },
       {
         "title": "Start the timer",
@@ -900,7 +900,7 @@
       }
     ],
     "privacyTitle": "What you focus on stays with you.",
-    "privacyBody": "Your sessions and tasks are stored on your device. There is no account, analytics or network connection in the app.",
+    "privacyBody": "Your sessions and tasks are stored on your device. There is no account and no analytics, and nothing you write leaves your device. The iPhone and iPad app only checks the App Store for a newer version.",
     "faqTitle": "Before you start",
     "faq": [
       {
@@ -947,7 +947,7 @@
     "insightsAlt": "Weekly insights with focus time, sessions and returns",
     "policy": {
       "title": "Privacy policy",
-      "updated": "Last updated: December 20, 2026",
+      "updated": "Last updated: December 22, 2026",
       "sections": [
         {
           "title": "Scope",
@@ -955,19 +955,23 @@
         },
         {
           "title": "Records on iPhone and iPad",
-          "body": "IshNepho stores your focus sessions on your device: the tasks, Return Lines and parked thoughts you write, the intention and protection level you choose, session times and returns, your optional answers about progress and how you feel, your app profiles, your introduction answers and your settings. No account is required. The app has no network features, does not send these records to IshVerse or anyone else, and does not include advertising or analytics SDKs. Device backups may include app data according to your Apple settings."
+          "body": "IshNepho stores your focus sessions on your device: the next steps, tasks and Return Lines you write, your parked thoughts, the habit and protection level you choose, session times and returns, your streak, your app profiles, your schedules, your always-allowed and never-allowed lists, the websites you choose to block, your usage limits, your sound and Reflection Room choices, and your settings. Older sessions may hold optional answers about progress and how you feel. No account is required. The app does not include advertising or analytics SDKs and does not send these records to IshVerse or anyone else. Device backups may include app data according to your Apple settings."
+        },
+        {
+          "title": "Checking the App Store",
+          "body": "On iPhone and iPad, the app occasionally asks Apple’s public App Store lookup whether a newer version is available, at most about twice a day and never during a session. The request contains the app’s bundle identifier and your country or region code and none of your records. As with any internet request, Apple receives your device’s IP address. IshVerse does not receive these requests. The Mac app does not connect to the internet."
         },
         {
           "title": "Screen Time access on iPhone and iPad",
-          "body": "App blocking is optional and uses Apple’s Screen Time frameworks. IshNepho asks for this permission only when you turn protection on. The apps you choose are represented by private tokens issued by Apple; the app does not convert them into app names. IshNepho does not collect or transmit your app usage or Screen Time history. The selection and the current protection state stay on your device, shared between the app and its Screen Time extension."
+          "body": "App blocking is optional and uses Apple’s Screen Time frameworks. IshNepho asks for this permission only when you turn protection on. The apps you choose are represented by private tokens issued by Apple; the app does not convert them into app names. IshNepho does not collect or transmit your app usage or Screen Time history. If you set usage alerts, Apple’s Device Activity service measures use against your limits on your device, and a monitor extension posts a local notification when a limit is reached; the notification never names an app. Your selection, schedules, lists, website choices and the current protection state stay on your device, shared between the app and its Screen Time extensions. When you edit a schedule, Apple’s report extension may show your most used apps; IshNepho itself cannot read that information."
         },
         {
           "title": "IshNepho on Mac",
-          "body": "The Mac app is a focus timer. It does not block apps and does not use Screen Time. It stores your focus sessions on your Mac: the tasks, Return Lines and parked thoughts you write, session times and returns, and your settings. App nudges are off by default. If you turn them on and choose apps, only their names and bundle identifiers are saved. While a session is running, IshNepho notices when you switch to one of those apps so it can show a reminder; it does not close the app or keep a record of the switch. The Mac app has no network features and does not sync with iPhone or iPad. Backups of your Mac may include app data."
+          "body": "The Mac app is a focus timer. It does not block apps and does not use Screen Time. It stores your focus sessions on your Mac: the next steps and parked thoughts you write, session times and returns, your streak, your reminder schedules and your settings. App nudges are off by default. If you turn them on and choose apps, only their names and bundle identifiers are saved. While a session is running or a schedule is open, IshNepho notices when you switch to one of those apps so it can show a reminder; it does not close the app or keep a record of the switch. Reminder notifications are optional, and their text never names your task. A sound you pick plays with your session and stops with it. The Mac app has no network features and does not sync with iPhone or iPad. Backups of your Mac may include app data."
         },
         {
           "title": "Notifications",
-          "body": "Reminders on iPhone and iPad are optional, scheduled on your device, and permission is requested only when you turn one on. Reminder text never includes your task. You can manage notification permissions in your device’s Settings."
+          "body": "Reminders and usage alerts on iPhone and iPad, and reminders on Mac, are optional. They are scheduled or triggered on your device, and permission is requested only when you turn one on. Notification text never includes your task and never names an app. You can manage notification permissions in your device’s Settings."
         },
         {
           "title": "Diagnostics",
@@ -975,7 +979,7 @@
         },
         {
           "title": "Deleting your data",
-          "body": "On iPhone and iPad, you can delete individual sessions or all session history in the app. Reset IshNepho deletes history, app profiles, your app selection and settings, and removes restrictions. Reset does not turn off Screen Time access, which has its own control in the app, and does not change Apple’s own Screen Time records. Deleting the app removes its local data. On Mac, you can delete individual sessions, or all finished sessions and their notes in Settings. Deleting the Mac app may leave its data on your Mac, so delete your history first."
+          "body": "On iPhone and iPad, you can delete individual sessions or all session history in the app. Reset IshNepho deletes history, app profiles, your app selection, schedules, lists, website choices, usage alerts and settings, and removes restrictions. Reset does not turn off Screen Time access, which has its own control in the app, and does not change Apple’s own Screen Time records. A locked adult-website filter stays on until you remove Screen Time access in iPhone Settings or delete the app. Deleting the app removes its local data. On Mac, you can delete individual sessions, or all finished sessions and their notes in Settings. Deleting the Mac app may leave its data on your Mac, so delete your history first."
         },
         {
           "title": "Contacting support",

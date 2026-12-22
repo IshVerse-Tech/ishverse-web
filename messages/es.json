@@ -852,7 +852,7 @@
       },
       {
         "title": "Volver a concentrarte",
-        "body": "Si te desvías, relee tu frase de regreso y vuelve."
+        "body": "Si te desvías, relee tu próximo paso y vuelve."
       },
       {
         "title": "Aparcar una idea",
@@ -888,7 +888,7 @@
     "steps": [
       {
         "title": "Define tu intención",
-        "body": "Escribe la tarea y una frase corta que te haga volver."
+        "body": "Escribe tu próximo paso en pocas palabras."
       },
       {
         "title": "Inicia el temporizador",
@@ -900,7 +900,7 @@
       }
     ],
     "privacyTitle": "En qué te concentras es cosa tuya.",
-    "privacyBody": "Tus sesiones y tareas se guardan en tu dispositivo. La app no tiene cuenta, analíticas ni conexión de red.",
+    "privacyBody": "Tus sesiones y tareas se guardan en tu dispositivo. No hay cuenta ni analíticas, y nada de lo que escribes sale de tu dispositivo. La app para iPhone y iPad solo consulta el App Store para saber si hay una versión nueva.",
     "faqTitle": "Antes de empezar",
     "faq": [
       {
@@ -947,7 +947,7 @@
     "insightsAlt": "Estadísticas semanales con tiempo de concentración, sesiones y regresos",
     "policy": {
       "title": "Política de privacidad",
-      "updated": "Última actualización: 20 de diciembre de 2026",
+      "updated": "Última actualización: 22 de diciembre de 2026",
       "sections": [
         {
           "title": "Alcance",
@@ -955,19 +955,23 @@
         },
         {
           "title": "Registros en iPhone y iPad",
-          "body": "IshNepho guarda tus sesiones de concentración en tu dispositivo: las tareas, las frases de regreso y las ideas aparcadas que escribes, la intención y el nivel de protección que eliges, los horarios y regresos de cada sesión, tus respuestas opcionales sobre tu avance y cómo te sientes, tus perfiles de apps, tus respuestas iniciales y tus ajustes. No se necesita cuenta. La app no tiene funciones de red, no envía estos registros a IshVerse ni a nadie y no incluye SDK de publicidad ni de analíticas. Las copias de seguridad del dispositivo pueden incluir datos de la app según tus ajustes de Apple."
+          "body": "IshNepho guarda tus sesiones de concentración en tu dispositivo: los próximos pasos, tareas y frases de regreso que escribes, tus ideas aparcadas, el hábito y el nivel de protección que eliges, los horarios y regresos de cada sesión, tu racha, tus perfiles de apps, tus horarios programados, tus listas de apps siempre permitidas y nunca permitidas, los sitios web que decides bloquear, tus límites de uso, tus elecciones de sonido y de la Sala de reflexión, y tus ajustes. Las sesiones antiguas pueden conservar respuestas opcionales sobre tu avance y cómo te sentías. No se necesita cuenta. La app no incluye SDK de publicidad ni de analíticas y no envía estos registros a IshVerse ni a nadie. Las copias de seguridad del dispositivo pueden incluir datos de la app según tus ajustes de Apple."
+        },
+        {
+          "title": "Consulta al App Store",
+          "body": "En iPhone y iPad, la app consulta de vez en cuando el servicio público de búsqueda del App Store de Apple para saber si hay una versión nueva, como máximo unas dos veces al día y nunca durante una sesión. La solicitud contiene el identificador de paquete de la app y tu código de país o región, y ninguno de tus registros. Como en cualquier solicitud de internet, Apple recibe la dirección IP de tu dispositivo. IshVerse no recibe estas solicitudes. La app para Mac no se conecta a internet."
         },
         {
           "title": "Acceso a Tiempo de Uso en iPhone y iPad",
-          "body": "El bloqueo de apps es opcional y usa los marcos de Tiempo de Uso de Apple. IshNepho pide este permiso solo cuando activas la protección. Las apps que eliges se representan con identificadores privados emitidos por Apple; la app no los convierte en nombres de apps. IshNepho no recopila ni transmite tu uso de apps ni tu historial de Tiempo de Uso. La selección y el estado actual de la protección permanecen en tu dispositivo, compartidos entre la app y su extensión de Tiempo de Uso."
+          "body": "El bloqueo de apps es opcional y usa los marcos de Tiempo de Uso de Apple. IshNepho pide este permiso solo cuando activas la protección. Las apps que eliges se representan con identificadores privados emitidos por Apple; la app no los convierte en nombres de apps. IshNepho no recopila ni transmite tu uso de apps ni tu historial de Tiempo de Uso. Si configuras alertas de uso, el servicio Device Activity de Apple mide el uso frente a tus límites en tu dispositivo, y una extensión de monitorización publica una notificación local cuando se alcanza un límite; la notificación nunca nombra una app. Tu selección, tus horarios, tus listas, tus sitios web y el estado actual de la protección permanecen en tu dispositivo, compartidos entre la app y sus extensiones de Tiempo de Uso. Al editar un horario, la extensión de informes de Apple puede mostrar tus apps más usadas; la propia IshNepho no puede leer esa información."
         },
         {
           "title": "IshNepho en Mac",
-          "body": "La app para Mac es un temporizador de concentración. No bloquea apps ni usa Tiempo de Uso. Guarda tus sesiones en tu Mac: las tareas, las frases de regreso y las ideas aparcadas que escribes, los horarios y regresos de cada sesión y tus ajustes. Los avisos de apps están desactivados de forma predeterminada. Si los activas y eliges apps, solo se guardan sus nombres e identificadores de paquete. Mientras hay una sesión en curso, IshNepho detecta cuándo cambias a una de esas apps para mostrar un recordatorio; no cierra la app ni registra el cambio. La app para Mac no tiene funciones de red y no se sincroniza con iPhone ni iPad. Las copias de seguridad de tu Mac pueden incluir datos de la app."
+          "body": "La app para Mac es un temporizador de concentración. No bloquea apps ni usa Tiempo de Uso. Guarda tus sesiones en tu Mac: los próximos pasos e ideas aparcadas que escribes, los horarios y regresos de cada sesión, tu racha, tus horarios de recordatorio y tus ajustes. Los avisos de apps están desactivados de forma predeterminada. Si los activas y eliges apps, solo se guardan sus nombres e identificadores de paquete. Mientras hay una sesión en curso o un horario abierto, IshNepho detecta cuándo cambias a una de esas apps para mostrar un recordatorio; no cierra la app ni registra el cambio. Las notificaciones de recordatorio son opcionales y su texto nunca nombra tu tarea. Un sonido que elijas suena con tu sesión y se detiene con ella. La app para Mac no tiene funciones de red y no se sincroniza con iPhone ni iPad. Las copias de seguridad de tu Mac pueden incluir datos de la app."
         },
         {
           "title": "Notificaciones",
-          "body": "Los recordatorios en iPhone y iPad son opcionales, se programan en tu dispositivo y el permiso se pide solo cuando activas uno. El texto del recordatorio nunca incluye tu tarea. Puedes gestionar el permiso de notificaciones en los Ajustes de tu dispositivo."
+          "body": "Los recordatorios y las alertas de uso en iPhone y iPad, y los recordatorios en Mac, son opcionales. Se programan o se activan en tu dispositivo, y el permiso se pide solo cuando activas uno. El texto de la notificación nunca incluye tu tarea ni nombra una app. Puedes gestionar el permiso de notificaciones en los Ajustes de tu dispositivo."
         },
         {
           "title": "Diagnósticos",
@@ -975,7 +979,7 @@
         },
         {
           "title": "Eliminar tus datos",
-          "body": "En iPhone y iPad puedes borrar sesiones sueltas o todo el historial en la app. Restablecer IshNepho borra el historial, los perfiles de apps, tu selección de apps y los ajustes, y quita las restricciones. No desactiva el acceso a Tiempo de Uso, que tiene su propio control en la app, ni cambia los registros de Tiempo de Uso de Apple. Al eliminar la app se borran sus datos locales. En Mac puedes borrar sesiones sueltas o, en Ajustes, todas las sesiones terminadas y sus notas. Eliminar la app de Mac puede dejar sus datos en tu Mac, así que borra antes el historial."
+          "body": "En iPhone y iPad puedes borrar sesiones sueltas o todo el historial en la app. Restablecer IshNepho borra el historial, los perfiles de apps, tu selección de apps, los horarios, las listas, los sitios web, las alertas de uso y los ajustes, y quita las restricciones. No desactiva el acceso a Tiempo de Uso, que tiene su propio control en la app, ni cambia los registros de Tiempo de Uso de Apple. Un filtro de sitios para adultos bloqueado sigue activo hasta que quites el acceso a Tiempo de Uso en los Ajustes del iPhone o elimines la app. Al eliminar la app se borran sus datos locales. En Mac puedes borrar sesiones sueltas o, en Ajustes, todas las sesiones terminadas y sus notas. Eliminar la app de Mac puede dejar sus datos en tu Mac, así que borra antes el historial."
         },
         {
           "title": "Contacto con soporte",
