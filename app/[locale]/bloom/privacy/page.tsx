@@ -24,7 +24,7 @@ export default function BloomPrivacy() {
       <p className="text-sm text-accent-text">IshBloom · iOS</p>
       <h1 className="mt-4 text-4xl font-bold tracking-tight">Privacy policy</h1>
       <p className="mt-3 text-sm text-fg-secondary">
-        Last updated <time dateTime="2026-11-26">November 26, 2026</time> · This policy is provided
+        Last updated <time dateTime="2026-12-22">December 22, 2026</time> · This policy is provided
         in English.
       </p>
       <div className="mt-9 space-y-8 leading-relaxed">
@@ -35,10 +35,10 @@ export default function BloomPrivacy() {
           <p className="mt-3">
             IshBloom is a hexagonal puzzle game for iPhone and iPad, published by Ishmael Affum
             Kwakye under IshVerse. This policy covers the app, the IshBloom website, and support
-            communications. It covers version 1.2.0, which adds optional App Store purchases
-            (IshBloom Plus and Support IshBloom) and Game Center leaderboards and achievements, and
-            the advertising features introduced in the 1.1 releases. Version 1.0 does not include
-            the Google advertising and consent SDKs described below.
+            communications. It covers version 1.2.4, which shows ads again to players without
+            IshBloom Plus, and the features added in 1.2.0: optional App Store purchases (IshBloom
+            Plus and Support IshBloom) and Game Center leaderboards and achievements. Version 1.0
+            does not include the Google advertising and consent SDKs described below.
           </p>
           <p className="mt-3">
             You do not need an IshVerse account to play. Core gameplay and locally saved progress
@@ -168,16 +168,15 @@ export default function BloomPrivacy() {
             Advertising through Google AdMob
           </h2>
           <p className="mt-3">
-            <strong>Version 1.2.0 shows no ads.</strong> The Google advertising and consent SDKs
-            remain in the app, but they are not started, so they do not load ads, show consent
-            forms, or collect the information described in this section while ads are paused. A
-            later update is expected to turn ads back on for players without IshBloom Plus; the app
-            never starts the advertising SDK for IshBloom Plus subscribers. The rest of this section
-            describes how ads work when they are on.
+            <strong>Ads in version 1.2.4 and later.</strong> Players without IshBloom Plus see the
+            ads described in this section. The app never starts the Google advertising SDK for
+            IshBloom Plus subscribers, so they see no ads and no Google consent form. Versions 1.2.0
+            to 1.2.3 showed no ads; in those versions the Google advertising and consent SDKs were
+            not started.
           </p>
           <p className="mt-3">
-            IshBloom 1.1 shows Google AdMob banner ads on the modes screen and below the gameplay
-            tray where space permits, occasional full-screen interstitials at game transitions, and
+            IshBloom shows Google AdMob banner ads on the modes screen and below the gameplay tray
+            where space permits, occasional full-screen interstitials at game transitions, and
             optional rewarded ads for an extra chance or an eligible Journey bonus star. You can
             decline rewarded ads and use the normal retry or continuation options available in the
             game.
@@ -392,7 +391,8 @@ export default function BloomPrivacy() {
             and limiting the ads and ad technology used for those requests; IshVerse does not
             control or audit how Google applies it. When the app is online, Google&#x27;s
             advertising and consent services can still process the technical information described
-            in this policy. Playing offline avoids advertising. IshBloom 1.2.0 shows no ads.
+            in this policy. Playing offline avoids advertising. IshBloom Plus subscribers see no
+            ads.
           </p>
           <p className="mt-3">
             Parents and guardians should review the current App Store age rating, device controls,
