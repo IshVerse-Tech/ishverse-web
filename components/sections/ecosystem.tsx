@@ -1,6 +1,6 @@
 /**
  * Module: Ecosystem
- * Context: See DESIGN.md §10 — products section: one card per product.
+ * Context: See DESIGN.md §10 — products section: a showcase card per product.
  * Localized (Phase 4): builds the card strings from the message catalog.
  *
  * Exports:
@@ -20,6 +20,7 @@ export function Ecosystem() {
   const products: LocalizedProduct[] = siteConfig.products.map((p) => ({
     id: p.id,
     name: p.name,
+    status: p.status,
     href: p.href,
     path: p.path,
     availability: t(`${p.id}Availability`),
@@ -27,6 +28,10 @@ export function Ecosystem() {
     domain: t(`${p.id}Domain`),
     oneLiner: t(`${p.id}Line`),
   }));
+
+  // Two, one full-width, two: five products with no orphan card.
+  const order: LocalizedProduct["id"][] = ["gospel", "bloom", "rize", "workout", "nepho"];
+  products.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
 
   return (
     <Section id="products" className="scroll-mt-24 py-14 sm:py-24 md:py-32">
@@ -39,9 +44,9 @@ export function Ecosystem() {
         </h2>
         <p className="mt-4 max-w-prose text-base leading-relaxed text-fg-secondary">{t("sub")}</p>
       </Reveal>
-      <div className="mt-8 grid auto-rows-fr gap-5 md:mt-12 md:grid-cols-2">
+      <div className="mt-8 grid grid-cols-1 gap-5 md:mt-12 md:grid-cols-2">
         {products.map((p, i) => (
-          <Reveal key={p.name} delay={i * 60}>
+          <Reveal key={p.id} delay={i * 60} className={p.id === "rize" ? "md:col-span-2" : ""}>
             <ProductCard product={p} />
           </Reveal>
         ))}

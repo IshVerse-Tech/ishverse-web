@@ -46,15 +46,15 @@ const CELLS: ({ code: string; room: string; moving?: boolean } | null)[][] = [
   [null, { code: "ENGL 150", room: "JQB 21" }, null, { code: "ENGL 150", room: "JQB 21" }, null],
 ];
 
-export function RizeTimetableGrid() {
+export function RizeTimetableGrid({ className = "mt-14 sm:mt-16" }: { className?: string }) {
   const t = useTranslations("rize.grid");
   const days = [t("day1"), t("day2"), t("day3"), t("day4"), t("day5")];
 
   return (
-    <figure className="mt-14 sm:mt-16">
+    <figure className={className}>
       <div className="overflow-hidden rounded-2xl border border-divider bg-surface p-3 text-left sm:p-5">
         {/* Day header — the leading empty cell aligns with the time gutter. */}
-        <div className="grid grid-cols-[2.6rem_repeat(5,1fr)] gap-1 sm:grid-cols-[3.4rem_repeat(5,1fr)] sm:gap-1.5">
+        <div className="grid grid-cols-[2.6rem_repeat(5,minmax(0,1fr))] gap-1 sm:grid-cols-[3.4rem_repeat(5,minmax(0,1fr))] sm:gap-1.5">
           <div aria-hidden />
           {days.map((day) => (
             <div
