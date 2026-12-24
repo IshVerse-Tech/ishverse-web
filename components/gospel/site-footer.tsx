@@ -32,7 +32,7 @@ export function GospelSiteFooter() {
       links: [
         { label: "IshVerse", href: companyHref(locale) },
         { label: t("footer.linkContact"), href: `mailto:${siteConfig.contactEmail}` },
-        { label: t("footer.linkSupport"), href: `mailto:${siteConfig.supportEmail}` },
+        { label: t("footer.linkSupport"), href: "/support" },
       ],
     },
     {
