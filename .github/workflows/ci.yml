@@ -25,7 +25,7 @@ jobs:
 
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: "3.12"
 
       - name: Reject data, secrets and generated files in Git
         run: python scripts/check-publication.py
@@ -54,6 +54,14 @@ jobs:
       - name: Validate change-scope guards
         if: steps.scope.outputs.code == 'true'
         run: npm run test:scope
+
+      - name: Support email tests
+        if: steps.scope.outputs.code == 'true'
+        run: npm run test:support
+
+      - name: Check formatting
+        if: steps.scope.outputs.code == 'true'
+        run: npm run format:check
 
       - name: Type check
         if: steps.scope.outputs.code == 'true'
