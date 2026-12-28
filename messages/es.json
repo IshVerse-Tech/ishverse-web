@@ -57,16 +57,16 @@
       "step3Desc": "La constancia se acumula. Tu formación se profundiza, tu racha se mantiene, tu comunidad lo ve."
     },
     "breakingHabits": {
-      "badge": "Romper hábitos",
-      "heading": "Intervención anclada en la Escritura en tu momento más difícil.",
-      "body": "No es un contador de rachas. Un pacto diario —basado en el versículo que elijas— que te acompaña en el momento de la tentación, y una comunidad que te ayuda a levantarte cuando caes.",
-      "p1Title": "Versículo ancla",
-      "p1Desc": "Elige la Escritura a la que vuelves en el momento de la tentación.",
-      "p2Title": "Intervención en tiempo real",
-      "p2Desc": "Una respuesta «si-entonces» comprometida de antemano, en cuanto llega el impulso.",
-      "p3Title": "Compañero de rendición de cuentas",
-      "p3Desc": "Un aliado opcional que ve tu racha y tu versículo, nunca tus detalles.",
-      "habitAlt": "La pantalla Romper hábitos de IshGospel con versículo ancla y racha"
+      "badge": "Hábitos",
+      "heading": "Crea buenos hábitos. Deja atrás los demás.",
+      "body": "Elige qué quieres crear o dejar atrás, y los días que te convienen. Registra con honestidad. Un tropiezo nunca borra los días que salieron bien.",
+      "p1Title": "Con la Escritura como ancla",
+      "p1Desc": "Elige un versículo al que aferrarte y lo tendrás cuando lo necesites.",
+      "p2Title": "Ayuda en un momento difícil",
+      "p2Desc": "Haz una pausa, recuerda por qué importa y sigue el plan que hiciste. Puedes omitir cualquier paso.",
+      "p3Title": "Privados desde el principio",
+      "p3Desc": "Los hábitos se quedan en tu dispositivo. Los recordatorios nunca muestran su nombre, y puedes bloquearlos.",
+      "habitAlt": "La pantalla Hábitos de IshGospel, con los registros de hoy y los últimos siete días de cada hábito"
     },
     "themeShowcase": {
       "eyebrow": "Diseñado para desaparecer",
