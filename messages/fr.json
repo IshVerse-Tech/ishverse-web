@@ -57,16 +57,16 @@
       "step3Desc": "La constance s'accumule. Votre formation s'approfondit, votre série tient, votre communauté le voit."
     },
     "breakingHabits": {
-      "badge": "Briser les habitudes",
-      "heading": "Une intervention ancrée dans l'Écriture à votre moment le plus difficile.",
-      "body": "Pas un compteur de séries. Une alliance quotidienne — fondée sur le verset que vous choisissez — qui vous accompagne à l'instant de la tentation, et une communauté qui vous aide à vous relever après une chute.",
-      "p1Title": "Verset d'ancrage",
-      "p1Desc": "Choisissez l'Écriture vers laquelle vous revenez au moment de la tentation.",
-      "p2Title": "Intervention en temps réel",
-      "p2Desc": "Une réponse « si-alors » décidée à l'avance, dès que l'envie surgit.",
-      "p3Title": "Partenaire de responsabilité",
-      "p3Desc": "Un allié facultatif qui voit votre série et votre verset, jamais vos détails.",
-      "habitAlt": "L'écran Rompre les habitudes d'IshGospel avec verset ancre et série"
+      "badge": "Habitudes",
+      "heading": "Prenez de bonnes habitudes. Laissez les autres derrière vous.",
+      "body": "Choisissez ce que vous voulez commencer ou arrêter, et les jours qui vous conviennent. Notez vos journées avec honnêteté. Un écart n’efface jamais les jours réussis.",
+      "p1Title": "Ancrées dans l’Écriture",
+      "p1Desc": "Choisissez un verset qui compte pour vous : il est là quand vous en avez besoin.",
+      "p2Title": "De l’aide dans un moment difficile",
+      "p2Desc": "Faites une pause, rappelez-vous pourquoi c’est important et suivez le plan que vous avez préparé. Chaque étape est facultative.",
+      "p3Title": "Privées par défaut",
+      "p3Desc": "Vos habitudes restent sur votre appareil. Les rappels n’affichent jamais leur nom, et vous pouvez les verrouiller.",
+      "habitAlt": "L’écran Habitudes d’IshGospel, avec les journées notées aujourd’hui et les sept derniers jours de chaque habitude"
     },
     "themeShowcase": {
       "eyebrow": "Conçu pour s'effacer",
