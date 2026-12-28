@@ -57,16 +57,16 @@
       "step3Desc": "A constância se acumula. Sua formação se aprofunda, sua sequência se mantém, sua comunidade vê."
     },
     "breakingHabits": {
-      "badge": "Quebrar hábitos",
-      "heading": "Intervenção ancorada na Escritura no seu momento mais difícil.",
-      "body": "Não é um contador de sequências. Um pacto diário — baseado no versículo que você escolher — que te encontra no momento da tentação, e uma comunidade que te ajuda a se levantar quando você cai.",
-      "p1Title": "Versículo âncora",
-      "p1Desc": "Escolha a Escritura à qual você retorna no momento da tentação.",
-      "p2Title": "Intervenção em tempo real",
-      "p2Desc": "Uma resposta «se-então» pré-combinada, no instante em que o impulso chega.",
-      "p3Title": "Parceiro de responsabilidade",
-      "p3Desc": "Um aliado opcional que vê sua sequência e seu versículo, nunca seus detalhes.",
-      "habitAlt": "A tela Quebrar hábitos do IshGospel com versículo âncora e sequência"
+      "badge": "Hábitos",
+      "heading": "Crie bons hábitos. Deixe os outros para trás.",
+      "body": "Escolha o que quer criar ou deixar para trás, e os dias que funcionam para você. Registre com honestidade. Um tropeço nunca apaga os dias que deram certo.",
+      "p1Title": "Ancorados na Escritura",
+      "p1Desc": "Escolha um versículo para se firmar, e ele estará lá quando você precisar.",
+      "p2Title": "Ajuda em um momento difícil",
+      "p2Desc": "Faça uma pausa, lembre por que isso importa e siga o plano que você fez. Você pode pular qualquer etapa.",
+      "p3Title": "Privados por padrão",
+      "p3Desc": "Os hábitos ficam no seu aparelho. Os lembretes nunca mostram o nome deles, e você pode bloqueá-los.",
+      "habitAlt": "A tela Hábitos do IshGospel, com os registros de hoje e os últimos sete dias de cada hábito"
     },
     "themeShowcase": {
       "eyebrow": "Projetado para desaparecer",

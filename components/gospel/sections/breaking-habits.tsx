@@ -1,19 +1,19 @@
 /**
  * Module: GospelBreakingHabits
- * Context: Ported from ishgospel-web — Breaking Habits feature spotlight with
- * the real habit screenshot. Localized (Phase 4).
+ * Context: Habits feature spotlight with the real habit screenshot. Localized.
+ * What the app does: ishgospel-docs/HABITS_IMPLEMENTATION.md.
  *
  * Exports:
  *   GospelBreakingHabits — server component
  */
 
 import { useTranslations } from "next-intl";
-import { BookMarked, HeartHandshake, Shield, ShieldBan } from "lucide-react";
+import { BookMarked, LifeBuoy, LockKeyhole, Shield } from "lucide-react";
 import { Section } from "../../ui/section";
 import { Reveal } from "../../reveal";
 import { PhoneFrame } from "../phone-frame";
 
-const ICONS = [BookMarked, ShieldBan, HeartHandshake] as const;
+const ICONS = [BookMarked, LifeBuoy, LockKeyhole] as const;
 
 export function GospelBreakingHabits() {
   const t = useTranslations("gospel.breakingHabits");
