@@ -57,16 +57,16 @@
       "step3Desc": "Consistency compounds. Your formation deepens, your streak holds, your community sees it."
     },
     "breakingHabits": {
-      "badge": "Breaking Habits",
-      "heading": "Scripture-anchored intervention at your hardest moment.",
-      "body": "Not a streak counter. A daily covenant — built on the verse you choose — that meets you the moment temptation hits, and a community that helps you rise again when you fall.",
-      "p1Title": "Anchor verse",
-      "p1Desc": "Choose the scripture you return to in the moment of temptation.",
-      "p2Title": "Real-time intervention",
-      "p2Desc": "A pre-committed if-then replacement, the instant the urge hits.",
-      "p3Title": "Accountability partner",
-      "p3Desc": "An optional ally who sees your streak and verse — never your details.",
-      "habitAlt": "The IshGospel Breaking Habits screen with anchor verse and streak"
+      "badge": "Habits",
+      "heading": "Build good habits. Leave the others behind.",
+      "body": "Choose what to build or to leave behind, and the days that suit you. Check in honestly. A setback never erases the days that went well.",
+      "p1Title": "Anchored in Scripture",
+      "p1Desc": "Choose a verse to hold on to, and it is there when you need it.",
+      "p2Title": "Help in a hard moment",
+      "p2Desc": "Pause, remember why it matters, and follow the plan you made. Skip any step.",
+      "p3Title": "Private by default",
+      "p3Desc": "Habits stay on your device. Reminders never show their names, and you can lock them.",
+      "habitAlt": "The IshGospel Habits screen, with today’s check-ins and the last seven days of each habit"
     },
     "themeShowcase": {
       "eyebrow": "Designed to disappear",
