@@ -1,11 +1,11 @@
 /**
  * Module: IshGospel Privacy Policy
  * Context: See middleware.ts — served at gospel.ishverse.com/privacy, the
- * Privacy Policy URL on the App Store listing
+ * Privacy Policy URL on the store listings
  * (ishgospel-docs/APP_STORE_SUBMISSION.md).
  *
- * Product-specific privacy policy for the IshGospel app. The current iPhone
- * and iPad release works without an account and collects no data; the
+ * Product-specific privacy policy for the IshGospel app. The current app
+ * works without an account and collects no data; the
  * account section describes what changes if a user creates one where that
  * is offered. The company-wide policy at ishverse.com/privacy also applies.
  *
@@ -27,7 +27,7 @@ export const metadata: Metadata = withSocial("gospel", {
   alternates: { canonical: `${gospelConfig.url}/privacy` },
 });
 
-const UPDATED = "December 24, 2026";
+const UPDATED = "December 30, 2026";
 const SUPPORT = "support@ishverse.com";
 
 const SUMMARY = [
@@ -72,20 +72,21 @@ export default async function GospelPrivacyPage({
 
       <H2 id="on-device">Using IshGospel without an account</H2>
       <P>
-        The IshGospel app for iPhone and iPad works without an account. Used this way, it collects
-        no personal data: nothing you create is sent to IshVerse, and we keep no server copy of it.
+        The IshGospel app for iPhone, iPad and Android works without an account. Used this way, it
+        collects no personal data: nothing you create is sent to IshVerse, and we keep no server
+        copy of it.
       </P>
       <P>
         Highlights, notes, reading progress and plans, journal entries, prayer logs, streaks, goals,
-        habit covenants and your settings are stored in the app&apos;s private storage on your
-        device. iOS may include that storage in your own iCloud or computer backups, under your
-        Apple account and Apple&apos;s terms.
+        habits and your settings are stored in the app&apos;s private storage on your device. Your
+        device may include that storage in your own backups, such as iCloud or Google backups, under
+        your Apple or Google account and their terms.
       </P>
 
       <H2 id="third-parties">When the app contacts other services</H2>
       <P>
-        The King James Version, World English Bible and Berean Standard Bible are built into the app
-        and need no connection. The app goes online only when you choose to:
+        Six Bibles in English, Spanish, French and Portuguese are built into the app and need no
+        connection. The app contacts other services when you:
       </P>
       <UL>
         <li>
@@ -98,13 +99,20 @@ export default async function GospelPrivacyPage({
           Platform key, audio streams from Faith Comes By Hearing using that key.
         </li>
         <li>
+          <strong className="text-fg">Support IshGospel</strong> — gifts are optional. The App Store
+          or Google Play provides the prices and takes the payment under its own terms. We never
+          receive your card or bank details; the store shows us a record of the order, such as its
+          date, amount and country.
+        </li>
+        <li>
           <strong className="text-fg">Open a link</strong> — such as this page or a source
           attribution, which opens in your browser.
         </li>
       </UL>
       <P>
         These services handle requests under their own privacy policies. The app sends them nothing
-        about you, and it contains no advertising, analytics, crash-reporting or tracking code.
+        you have written or recorded, and it contains no advertising, analytics, crash-reporting or
+        tracking code.
       </P>
 
       <H2 id="permissions">Permissions</H2>
@@ -117,8 +125,13 @@ export default async function GospelPrivacyPage({
           <strong className="text-fg">Photos</strong> — used to save a verse image you create to
           your library, when you ask.
         </li>
+        <li>
+          <strong className="text-fg">Face ID, Touch ID, fingerprint or passcode</strong> — used
+          only if you turn on the habit lock. Your device does the check; the app never sees your
+          face or fingerprint.
+        </li>
       </UL>
-      <P>You can change either one at any time in your device&apos;s Settings.</P>
+      <P>You can change these at any time in your device&apos;s Settings.</P>
 
       <H2 id="backups">Backups</H2>
       <P>
