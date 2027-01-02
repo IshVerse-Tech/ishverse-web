@@ -22,15 +22,16 @@ import { Contact } from "@/components/sections/contact";
 import { siteConfig } from "@/lib/site";
 
 // Organization data so search engines associate the ribbon mark with
-// IshVerse (logo) and list each product site as part of the company.
+// IshVerse (logo), its official social profiles, and each product site.
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
   name: siteConfig.name,
   url: siteConfig.url,
   logo: `${siteConfig.url}/brand/ishverse-logo-512.png`,
+  slogan: siteConfig.tagline,
   email: siteConfig.supportEmail,
-  sameAs: siteConfig.products.map((p) => p.href),
+  sameAs: [...Object.values(siteConfig.social), ...siteConfig.products.map((p) => p.href)],
 };
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {

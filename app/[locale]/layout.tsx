@@ -68,6 +68,7 @@ export async function generateMetadata({
     },
     twitter: {
       card: "summary_large_image",
+      site: siteConfig.xHandle,
       title,
       description: t("description"),
       images: ["/api/og/company"],
