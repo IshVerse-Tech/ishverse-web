@@ -29,6 +29,8 @@ type Preset = {
   origin: string;
   image: { url: string; width: number; height: number };
   card: "summary" | "summary_large_image";
+  /** The site's own X account, credited on link previews (`twitter:site`). */
+  xHandle?: string;
 };
 
 const PRESETS: Record<ProductKey, Preset> = {
@@ -37,12 +39,14 @@ const PRESETS: Record<ProductKey, Preset> = {
     origin: siteConfig.url,
     image: { url: `${siteConfig.url}/api/og/company`, width: 1200, height: 630 },
     card: "summary_large_image",
+    xHandle: siteConfig.xHandle,
   },
   bloom: {
     siteName: bloomConfig.name,
     origin: bloomConfig.url,
     image: { url: `${bloomConfig.url}/bloom/og.jpg`, width: 1200, height: 630 },
     card: "summary_large_image",
+    xHandle: bloomConfig.xHandle,
   },
   workout: {
     siteName: workoutConfig.name,
@@ -116,6 +120,7 @@ export function withSocial(
     openGraph: og,
     twitter: {
       card: p.card,
+      ...(p.xHandle ? { site: p.xHandle } : {}),
       title: (og as { title?: string }).title ?? title,
       description: (og as { description?: string }).description ?? description,
       images: [imageUrl],

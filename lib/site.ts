@@ -7,7 +7,7 @@
  * components and makes SEO/metadata edits a single-file change.
  *
  * Exports:
- *   siteConfig — name, wordmark, tagline, description, url, contact, products
+ *   siteConfig — name, wordmark, tagline, description, url, contact, social, products
  *   Product    — the shape of one ecosystem product entry
  */
 
@@ -32,6 +32,15 @@ export const siteConfig = {
   url: "https://ishverse.com",
   contactEmail: "support@ishverse.com",
   supportEmail: "support@ishverse.com",
+  /** Official company profiles, listed as `sameAs` in the Organization data. */
+  social: {
+    facebook: "https://www.facebook.com/profile.php?id=61596585912078",
+    instagram: "https://www.instagram.com/ishversetech",
+    x: "https://x.com/IshVerseTech",
+    youtube: "https://www.youtube.com/@IshVerseTech",
+    whatsapp: "https://whatsapp.com/channel/0029Vb9bGBUK5cDAS4nqBV0U",
+  },
+  xHandle: "@IshVerseTech",
   products: [
     {
       id: "gospel",
